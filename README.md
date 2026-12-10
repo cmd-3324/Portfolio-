@@ -1,3 +1,4 @@
+**English** | [فارسی](README.fa.md)
 # Max Miller — Backend Developer Portfolio
 
 > A **zero-framework, single-page developer portfolio** showcasing Django & Laravel expertise. Built with vanilla HTML/CSS/JavaScript, featuring dark/light theme toggle, bilingual support (EN/FA with RTL), real-time Tehran clock, scroll-reveal animations, and EmailJS contact form. **No build step, no dependencies, no frameworks** — pure web standards.
